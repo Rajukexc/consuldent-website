@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply scroll-smooth antialiased;
+  }
+  body {
+    @apply min-h-screen bg-slate-50 text-slate-800 font-sans;
+  }
+}
+
+/* FullCalendar overrides */
+.fc {
+  --fc-border-color: #e2e8f0;
+  --fc-button-bg-color: #4f46e5;
+  --fc-button-border-color: #4f46e5;
+  --fc-button-hover-bg-color: #4338ca;
+  --fc-button-hover-border-color: #4338ca;
+  --fc-button-active-bg-color: #3730a3;
+  --fc-today-bg-color: #ecfdf5;
+  font-family: "DM Sans", system-ui, sans-serif;
+}
+
+.fc .fc-toolbar-title {
+  font-family: "Outfit", system-ui, sans-serif;
+  font-weight: 600;
+}
+
+.fc-day-today {
+  background-color: #ecfdf5 !important;
+}
+
+.fc-day-today .fc-daygrid-day-number {
+  background-color: #10b981;
+  color: white;
+  border-radius: 9999px;
+  width: 1.75rem;
+  height: 1.75rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+}
+
+@media (max-width: 640px) {
+  .fc .fc-toolbar-title {
+    font-size: 0.875rem;
+  }
+  .fc .fc-button {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.75rem;
+  }
+}
